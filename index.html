@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="hero">IMAGE GALLERY</h1>
+
+<section id="projects">
+    <div class="container">
+
+        <!-- Filter Menu -->
+        <div class="items-links">
+            <span class="item-link menu-active" data-name="all">All</span>
+            <span class="item-link" data-name="hair-care">Hair-care</span>
+            <span class="item-link" data-name="skin-care">Skin-care</span>
+            <span class="item-link" data-name="body-care">Body-care</span>
+        </div>
+
+        <!-- Gallery -->
+        <div class="gallery">
+            <div class="project-img" data-name="body-care">
+                <img src="b1.jpg">
+            </div>
+            <div class="project-img" data-name="hair-care">
+                <img src="h1.jpg">
+            </div>
+            <div class="project-img" data-name="skin-care">
+                <img src="s1.jpg">
+            </div>
+            <div class="project-img" data-name="body-care">
+                <img src="b2.jpg">
+            </div>
+            <div class="project-img" data-name="body-care">
+                <img src="b3.jpg">
+            </div>
+            <div class="project-img" data-name="skin-care">
+                <img src="s2 copy.jpg">
+            </div>
+            <div class="project-img" data-name="hair-care">
+                <img src="h2.jpg">
+            </div>
+            <div class="project-img" data-name="skin-care">
+                <img src="s3.jpg">
+            </div>
+            <div class="project-img" data-name="hair-care">
+                <img src="h3.jpg">
+            </div>
+            <div class="project-img" data-name="body-care">
+                <img src="b4.jpg">
+            </div>
+            <div class="project-img" data-name="hair-care">
+                <img src="h4.jpg">
+            </div>
+            <div class="project-img" data-name="skin-care">
+                <img src="s4.jpg">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <button class="prev">&#10094;</button>
+    <img id="lightbox-img">
+    <button class="next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
